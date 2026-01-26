@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: authuser
+  datasource:
+    url: jdbc:postgresql://localhost:5433/ead_authuser
+    username: ${USERNAME}
+    password: ${PASSWORD}
+  jpa:
+    database:
+      platform: org.hibernate.dialect.PostgreSQLDialect
+      platform-dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      jdbc:
+        lob.non-contextual-cration: true
